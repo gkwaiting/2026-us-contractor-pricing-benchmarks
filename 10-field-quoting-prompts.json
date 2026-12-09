@@ -1,0 +1,62 @@
+[
+  {
+    "id": "S01",
+    "trade": "Handyman",
+    "prompt": "Quote for Mike Miller at 412 Oak St: cut out and patch two 14-inch plumbing drywall holes in the hallway, match knockdown texture, and spot-prime. Flat rate $385, valid 14 days.",
+    "expected_output": "Itemized drywall repair line ($385) + scope notes + US Letter PDF"
+  },
+  {
+    "id": "S02",
+    "trade": "Handyman",
+    "prompt": "Fence repair for Sarah Lee: replace 4 storm-damaged cedar panels at $95 each, reset 2 leaning 4x4 posts in fast-set concrete at $165 each, plus $75 old lumber haul-away.",
+    "expected_output": "3 structured lines ($380 + $330 + $75 = $785) + PDF"
+  },
+  {
+    "id": "S03",
+    "trade": "Bilingual (ES->EN)",
+    "prompt": "Hola, presupuesto para el señor Garcia: cambiar dos llaves de agua en el baño y ajustar la puerta, 3 horas de mano de obra a 85 dólares la hora más 45 dólares de materiales.",
+    "expected_output": "Clean English PDF: Labor 3x$85 ($255) + Materials ($45) = $300"
+  },
+  {
+    "id": "S04",
+    "trade": "Handyman / Paint",
+    "prompt": "12 by 14 bedroom interior painting for David Kim: 2 coats Sherwin-Williams eggshell on walls $550, plus 48 linear feet of baseboards at $2.75 per foot. 30% deposit due to book.",
+    "expected_output": "Paint ($550) + Trim ($132) = $682 with 30% deposit ($204.60)"
+  },
+  {
+    "id": "S05",
+    "trade": "Lawn Care",
+    "prompt": "Weekly mowing quote for 840 Pine Rd: quarter-acre mow, string trim, concrete edging, and blow clippings at $68 per visit, plus 3 cubic yards hardwood mulch installed at $125 per yard.",
+    "expected_output": "Weekly service ($68) + Mulch install ($375) itemized clearly"
+  },
+  {
+    "id": "S06",
+    "trade": "Lawn Care",
+    "prompt": "Fall leaf cleanup for Linda Vance: half-acre yard with heavy wet oak leaves, clear all flower beds, and full trailer haul-away with dump fee. Flat rate $490.",
+    "expected_output": "Leaf clearing + green-waste disposal ($490) + PDF"
+  },
+  {
+    "id": "S07",
+    "trade": "Pressure Wash",
+    "prompt": "Driveway quote for Tom Baker: 750 sq ft 2-car concrete driveway and front walkway at $225, plus heavy automotive oil stain degreaser pre-treatment $65 and post-treatment rinse.",
+    "expected_output": "Wash ($225) + Oil treat ($65) = $290 + up to 2 site photos"
+  },
+  {
+    "id": "S08",
+    "trade": "Exterior Wash",
+    "prompt": "2-story 2,400 sq ft vinyl house soft wash at $420, plus exterior gutter brightening $95. Include standard oxidation disclaimer in terms.",
+    "expected_output": "Soft wash ($420) + Gutter bright ($95) = $515 + terms"
+  },
+  {
+    "id": "S09",
+    "trade": "House Cleaning",
+    "prompt": "3-bed 2-bath initial deep clean for Rachel Cruz: baseboards, blinds, kitchen degreasing $320, plus inside oven $45 and inside refrigerator $35.",
+    "expected_output": "Deep clean ($320) + Oven ($45) + Fridge ($35) = $400"
+  },
+  {
+    "id": "S10",
+    "trade": "Change Order / Sign",
+    "prompt": "Convert estimate to invoice for 190 Maple Ave: original porch repair $480 plus approved mid-job fascia board replacement $165, capture client signature on phone.",
+    "expected_output": "Invoice ($645) + embedded e-signature & local date stamp"
+  }
+]

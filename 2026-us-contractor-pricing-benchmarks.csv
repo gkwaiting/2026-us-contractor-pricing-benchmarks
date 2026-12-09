@@ -1,0 +1,13 @@
+trade,service_scope,billing_model,low_usd,high_usd,unit,notes,calculator_url
+Handyman,Hourly Labor / Minimum Call,Hourly or 1-2 hr minimum,75,125,per hour,"$95-$175 minimum service call; half-day $350-$450; full-day $650-$900+",https://www.getvoicebid.com/tools/handyman-hourly-rate-calculator
+Handyman,Drywall Patch & Texture,Flat rate per patch,150,550,per job,"Small-medium patches; full sheet or ceiling water damage $600-$1200+",https://www.getvoicebid.com/tools/drywall-repair-cost-calculator
+Handyman,Wood Fence Repair,Per post / panel + disposal,200,650,per job,"1-2 rotted 4x4 concrete posts $350-$650; gate rebuild $275-$600",https://www.getvoicebid.com/tools/fence-repair-cost-calculator
+Handyman / Painting,Interior Room Painting,Flat rate per room,450,850,per room,"12x12 bedroom 2 coats walls only; trim/baseboards +$2.00-$4.50/lin ft",https://www.getvoicebid.com/tools/interior-painting-quote-calculator
+Lawn Care,Residential Mowing,Per visit (weekly),45,95,per cut,"Bi-weekly adds 15%-25%; overgrown (>8 in) first cut $110-$220+",https://www.getvoicebid.com/tools/lawn-mowing-price-calculator
+Lawn Care,Mulch Installation,Per cubic yard installed,95,145,per cu yd,"Bulk material only $30-$55/yd; 1 cu yd covers ~108 sq ft at 3 inches",https://www.getvoicebid.com/tools/mulch-cost-calculator
+Lawn Care,Fall Leaf Cleanup,Flat rate + haul-away,150,525,per job,"Up to 1/4 acre; half-acre+ wet leaves with trailer dump $550-$1100+",https://www.getvoicebid.com/tools/leaf-cleanup-quote-calculator
+Exterior Cleaning,Driveway Pressure Wash,Per sq ft ($150-$200 min),0.18,0.35,per sq ft,"2-car concrete driveway avg $175-$300; oil/rust treatment +$65-$175",https://www.getvoicebid.com/tools/pressure-washing-price-calculator
+Exterior Cleaning,House Soft Washing,By sq ft and stories,250,650,per job,"1-2 story low-pressure SH wash; 3000+ sq ft or stucco $650-$950+",https://www.getvoicebid.com/tools/house-soft-wash-calculator
+Exterior Cleaning,Gutter Cleaning,Per linear foot,0.90,2.25,per lin ft,"1-story avg $150-$240; 2-story $220-$380; clogged downspouts +$50-$150",https://www.getvoicebid.com/tools/gutter-cleaning-price-calculator
+House Cleaning,Residential Cleaning (3B/2B),Flat rate by tier,150,450,per visit,"Recurring $150-$240; initial deep clean $250-$450; move-out $300-$550+",https://www.getvoicebid.com/tools/house-cleaning-quote-calculator
+Contractor Finance,Material & Parts Markup,Percentage on parts cost,20,35,percent,"30% markup = 23.1% gross margin; add $35-$50 pickup fee on small parts runs",https://www.getvoicebid.com/tools/material-markup-margin-calculator
