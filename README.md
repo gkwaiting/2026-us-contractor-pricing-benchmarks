@@ -38,8 +38,12 @@ Maintained by **[VoiceBid](https://www.getvoicebid.com/)** — a no-login mobile
 ---
 
 ## Free No-Login Contractor Tools (Zero Signup)
-- **All Free Calculators, Contracts & Scripts**: https://www.getvoicebid.com/tools
-- **5 Best Estimate Apps Comparison & 10-Scenario Benchmark**: https://www.getvoicebid.com/best-estimate-apps-for-solo-contractors
+- **All 17 Free Calculators, Contracts & Scripts**: https://www.getvoicebid.com/tools
+- **Free Editable Contractor PDF Templates**: https://www.getvoicebid.com/templates
+- **Trade-Specific Voice Quote Generators**: https://www.getvoicebid.com/trades
+- **6 Best Estimate Apps Comparison (VoiceBid vs. Joist vs. Invoice Simple vs. Wave vs. Jobber vs. Housecall Pro)**: https://www.getvoicebid.com/best-estimate-apps-for-solo-contractors
+- **VoiceBid vs. Joist (2026 Comparison)**: https://www.getvoicebid.com/compare/joist-alternative-for-solo-contractors
+- **VoiceBid vs. Invoice Simple (2026 Comparison)**: https://www.getvoicebid.com/compare/invoice-simple-alternative-for-solo-contractors
 - **VoiceBid Voice-to-PDF Quote App** (first 3 quotes free, no login): https://www.getvoicebid.com/
 
 ## License
