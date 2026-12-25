@@ -2,7 +2,7 @@
 
 An open, structured reference dataset of **2026 US residential service pricing benchmarks** and a **10-scenario reproducible field-quoting test corpus** for 1-person tradespeople across Handyman, Lawn Care, Pressure Washing, Gutter Cleaning, and House Cleaning.
 
-Maintained by **[VoiceBid](https://www.harborsum.com/)** — a no-login mobile voice-to-PDF quote & invoice app and free contractor toolkit.
+Maintained by **[HarborSum](https://www.harborsum.com/)** — a no-login mobile voice-to-PDF quote & invoice app and free contractor toolkit.
 
 ---
 
@@ -41,10 +41,10 @@ Maintained by **[VoiceBid](https://www.harborsum.com/)** — a no-login mobile v
 - **All 17 Free Calculators, Contracts & Scripts**: https://www.harborsum.com/tools
 - **Free Editable Contractor PDF Templates**: https://www.harborsum.com/templates
 - **Trade-Specific Voice Quote Generators**: https://www.harborsum.com/trades
-- **6 Best Estimate Apps Comparison (VoiceBid vs. Joist vs. Invoice Simple vs. Wave vs. Jobber vs. Housecall Pro)**: https://www.harborsum.com/best-estimate-apps-for-solo-contractors
-- **VoiceBid vs. Joist (2026 Comparison)**: https://www.harborsum.com/compare/joist-alternative-for-solo-contractors
-- **VoiceBid vs. Invoice Simple (2026 Comparison)**: https://www.harborsum.com/compare/invoice-simple-alternative-for-solo-contractors
-- **VoiceBid Voice-to-PDF Quote App** (first 3 quotes free, no login): https://www.harborsum.com/
+- **6 Best Estimate Apps Comparison (HarborSum vs. Joist vs. Invoice Simple vs. Wave vs. Jobber vs. Housecall Pro)**: https://www.harborsum.com/best-estimate-apps-for-solo-contractors
+- **HarborSum vs. Joist (2026 Comparison)**: https://www.harborsum.com/compare/joist-alternative-for-solo-contractors
+- **HarborSum vs. Invoice Simple (2026 Comparison)**: https://www.harborsum.com/compare/invoice-simple-alternative-for-solo-contractors
+- **HarborSum Voice-to-PDF Quote App** (first 3 quotes free, no login): https://www.harborsum.com/
 
 ## License
 Dataset & test corpus released under **CC BY 4.0** — free to cite, fork, and benchmark with attribution to [harborsum.com](https://www.harborsum.com/).
