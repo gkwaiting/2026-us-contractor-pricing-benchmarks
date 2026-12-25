@@ -47,4 +47,4 @@ Maintained by **[VoiceBid](https://www.harborsum.com/)** — a no-login mobile v
 - **VoiceBid Voice-to-PDF Quote App** (first 3 quotes free, no login): https://www.harborsum.com/
 
 ## License
-Dataset & test corpus released under **CC BY 4.0** — free to cite, fork, and benchmark with attribution to [getvoicebid.com](https://www.harborsum.com/).
+Dataset & test corpus released under **CC BY 4.0** — free to cite, fork, and benchmark with attribution to [harborsum.com](https://www.harborsum.com/).
